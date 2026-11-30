@@ -32,6 +32,6 @@ Tras aplicar todas las medidas y apagar la máquina virtual de forma limpia (`su
 
 ## 6. Instalación del Sistema Operativo
 
-![](2-Instalacion%20del%20sistema%20operativo.png)
+![](2-Instalación%20del%20sistema%20operativo.png)
 
 Con la red ya aislada en modo NAT, realicé la instalación limpia de **Ubuntu Server (ARM64)** sobre la máquina virtual `Ubuntu-Lab-Seguridad`. Contar con una instalación dedicada y aislada del sistema anfitrión me permite disponer de un entorno controlado para realizar pruebas de seguridad sin comprometer la estabilidad ni los archivos de mi equipo principal.
