@@ -29,3 +29,9 @@ Iniciando sesión directamente con la cuenta limitada `usuario_estandar`, creé 
 ![](5-Snapshot%20inicial.png)
 
 Tras aplicar todas las medidas y apagar la máquina virtual de forma limpia (`sudo poweroff`), generé una instantánea en el Administrador de Instantáneas de VirtualBox denominada **`Hardening Inicial`** *(equivalente al estado base "Clean Install - Hardening applied")*. Este punto de restauración funciona como respaldo seguro para revertir el laboratorio a su estado limpio ante cualquier falla o prueba maliciosa futura.
+
+## 6. Instalación del Sistema Operativo
+
+![](2-Instalacion%20del%20sistema%20operativo.png)
+
+Con la red ya aislada en modo NAT, realicé la instalación limpia de **Ubuntu Server (ARM64)** sobre la máquina virtual `Ubuntu-Lab-Seguridad`. Contar con una instalación dedicada y aislada del sistema anfitrión me permite disponer de un entorno controlado para realizar pruebas de seguridad sin comprometer la estabilidad ni los archivos de mi equipo principal.
